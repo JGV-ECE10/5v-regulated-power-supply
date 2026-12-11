@@ -10,7 +10,7 @@ A 5 V regulated power supply built from a 9 V / 500 mA transformer, a centre-tap
 
 ## Components
 - Step-down transformer (9 V, 500 mA)
-- Rectifier diodes (1N400x series)
+- Rectifier diodes (1N4007 series)
 - 1000 µF electrolytic capacitor
 - 7805 voltage regulator
 - Perforated board and plastic enclosure
