@@ -14,6 +14,8 @@ A 5 V regulated power supply built from a 9 V / 500 mA transformer, a centre-tap
 - 1000 µF electrolytic capacitor
 - 7805 voltage regulator
 - Perforated board and plastic enclosure
+## Photo
+![Inside view of the power supply](inside-view.jpg)  
 
 ## Documentation
 📄 [Full project report (PDF)](5V_Regulated_Power_Supply_Report.pdf)
