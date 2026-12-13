@@ -2,6 +2,8 @@
 
 A 5 V regulated power supply built from a 9 V / 500 mA transformer, a centre-tapped full-wave rectifier, a 1000 µF filter capacitor and a 7805 voltage regulator. It is used as the main bench supply for testing my other electronics projects.
 
+## Photo
+![Inside view of the power supply](inside-view.jpg) 
 ## Specifications
 - Input: 230 V AC, 50 Hz
 - Output: 5 V DC regulated (measured: 4.93 V)
@@ -14,8 +16,7 @@ A 5 V regulated power supply built from a 9 V / 500 mA transformer, a centre-tap
 - 1000 µF electrolytic capacitor
 - 7805 voltage regulator
 - Perforated board and plastic enclosure
-## Photo
-![Inside view of the power supply](inside-view.jpg)  
+ 
 
 ## Documentation
 📄 [Full project report (PDF)](5V_Regulated_Power_Supply_Report.pdf)
