@@ -1,7 +1,6 @@
 # 5V Regulated AC-to-DC Power Supply
 
 A 5 V regulated power supply built from a 9 V / 500 mA transformer, a centre-tapped full-wave rectifier, a 1000 µF filter capacitor and a 7805 voltage regulator. It is used as the main bench supply for testing my other electronics projects.
-
 ## Photo
 ![Inside view of the power supply](inside-view.jpg) 
 ## Specifications
